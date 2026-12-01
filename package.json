@@ -1,0 +1,1 @@
+{"description":"One-line game pitch entry for the Pitch a Game in One Line bounty on make.fun","license":"MIT","main":"main.ts","name":"pitch-a-game-in-one-line-entry","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
